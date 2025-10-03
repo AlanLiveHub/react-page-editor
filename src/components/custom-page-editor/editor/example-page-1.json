@@ -1,0 +1,660 @@
+{
+  "id": "2390df",
+  "version": 1,
+  "rows": [
+    {
+      "id": "4c7d90",
+      "cells": [
+        {
+          "id": "0bbgej",
+          "size": 12,
+          "dataI18n": {},
+          "rows": [
+            {
+              "id": "06jj58",
+              "cells": [
+                {
+                  "id": "wydf7r",
+                  "size": 12,
+                  "plugin": {
+                    "id": "ory/editor/core/layout/background",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "default": {
+                      "background": "/default-home/home_bg_1.jpg",
+                      "isParallax": false
+                    }
+                  },
+                  "rows": [
+                    {
+                      "id": "myc89g",
+                      "cells": [
+                        {
+                          "id": "qkb6a1",
+                          "size": 12,
+                          "plugin": {
+                            "id": "ory/editor/core/content/slate",
+                            "version": 1
+                          },
+                          "dataI18n": {
+                            "default": {
+                              "slate": [
+                                {
+                                  "type": "HEADINGS/HEADING-ONE",
+                                  "children": [
+                                    {
+                                      "text": "CRIE SEU SITE PROFISSIONAL"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "HEADINGS/HEADING-ONE",
+                                  "children": [
+                                    {
+                                      "text": "SUA MARCA, SUAS REGRAS."
+                                    }
+                                  ]
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "text": "Transforme seu trabalho em um site incrível, sem código e com total"
+                                    }
+                                  ],
+                                  "type": "HEADINGS/HEADING-FOUR"
+                                },
+                                {
+                                  "children": [
+                                    {
+                                      "text": "design. Divulgue seus negócios."
+                                    }
+                                  ],
+                                  "type": "HEADINGS/HEADING-FOUR"
+                                }
+                              ]
+                            }
+                          },
+                          "rows": [],
+                          "inline": null
+                        }
+                      ]
+                    },
+                    {
+                      "id": "oklrfa",
+                      "cells": [
+                        {
+                          "id": "q8vlio",
+                          "size": 12,
+                          "plugin": {
+                            "id": "button",
+                            "version": 1
+                          },
+                          "dataI18n": {
+                            "default": {
+                              "title": "Comece Agora",
+                              "href": "/authentication/sign-up",
+                              "backgroundColor": "#f39708",
+                              "alignment": "left",
+                              "openInNewWindow": false
+                            }
+                          },
+                          "rows": [],
+                          "inline": null
+                        }
+                      ]
+                    }
+                  ],
+                  "inline": null
+                }
+              ]
+            },
+            {
+              "id": "5xzvf6",
+              "cells": [
+                {
+                  "id": "hqzwvr",
+                  "size": 12,
+                  "plugin": {
+                    "id": "ory/editor/core/content/slate",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "en": {
+                      "slate": [
+                        {
+                          "children": [
+                            {
+                              "text": "Next Level Content Editing"
+                            }
+                          ],
+                          "type": "HEADINGS/HEADING-TWO",
+                          "data": {
+                            "align": "center"
+                          }
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "ReactPage"
+                            }
+                          ],
+                          "type": "HEADINGS/HEADING-ONE",
+                          "data": {
+                            "align": "center"
+                          }
+                        }
+                      ]
+                    },
+                    "default": {
+                      "slate": [
+                        {
+                          "children": [
+                            {
+                              "text": "COMO FUNCIONA"
+                            }
+                          ],
+                          "type": "HEADINGS/HEADING-TWO",
+                          "data": {
+                            "align": "center"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "rows": [],
+                  "inline": null
+                }
+              ]
+            }
+          ],
+          "inline": null
+        }
+      ]
+    },
+    {
+      "id": "y7jr1x",
+      "cells": [
+        {
+          "id": "kk5z46",
+          "size": 12,
+          "dataI18n": {},
+          "rows": [
+            {
+              "id": "duzchx",
+              "cells": [
+                {
+                  "id": "0t4fsd",
+                  "size": 3,
+                  "plugin": {
+                    "id": "card",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "default": {
+                      "blocks": [
+                        {
+                          "type": "icon",
+                          "level": 6,
+                          "content": "/default-home/home_edit_icon_1.png",
+                          "bold": false
+                        },
+                        {
+                          "type": "text",
+                          "content": "PERSONALIZAÇÃO TOTAL",
+                          "level": 4,
+                          "bold": true
+                        },
+                        {
+                          "type": "text",
+                          "content": "Araste e solte, costrua uma página do zero, sem codigo.",
+                          "bold": false,
+                          "level": 4
+                        }
+                      ],
+                      "backgroundColor": "#ffffff",
+                      "borderColor": "rgba(0,0,0,.125)",
+                      "shadowColor": "rgba(0,0,0,0.1)"
+                    }
+                  },
+                  "rows": [],
+                  "inline": null
+                },
+                {
+                  "id": "zhpx1z",
+                  "size": 3,
+                  "plugin": {
+                    "id": "card",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "default": {
+                      "blocks": [
+                        {
+                          "type": "icon",
+                          "level": 6,
+                          "content": "/default-home/home_upload_1.png",
+                          "bold": false
+                        },
+                        {
+                          "type": "text",
+                          "content": "HOSPEAGEM ACESSIVEL",
+                          "level": 4,
+                          "bold": true
+                        },
+                        {
+                          "type": "text",
+                          "content": "A solução ideal para começar gastando pouco.",
+                          "bold": false,
+                          "level": 4
+                        }
+                      ],
+                      "backgroundColor": "#ffffff",
+                      "borderColor": "rgba(0,0,0,.125)",
+                      "shadowColor": "rgba(0,0,0,0.1)"
+                    }
+                  },
+                  "rows": [],
+                  "inline": null
+                },
+                {
+                  "id": "da006u",
+                  "size": 3,
+                  "plugin": {
+                    "id": "card",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "default": {
+                      "blocks": [
+                        {
+                          "type": "icon",
+                          "level": 6,
+                          "content": "/default-home/home_sale_2.png",
+                          "bold": false
+                        },
+                        {
+                          "type": "text",
+                          "content": "OTIMO PARA VENDAS",
+                          "level": 4,
+                          "bold": true
+                        },
+                        {
+                          "type": "text",
+                          "content": "Mostre seu serviço de forma clara e profissional.",
+                          "bold": false,
+                          "level": 4
+                        }
+                      ],
+                      "backgroundColor": "#ffffff",
+                      "borderColor": "rgba(0,0,0,.125)",
+                      "shadowColor": "rgba(0,0,0,0.1)"
+                    }
+                  },
+                  "rows": [],
+                  "inline": null
+                },
+                {
+                  "id": "f7ia73",
+                  "size": 3,
+                  "plugin": {
+                    "id": "card",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "default": {
+                      "blocks": [
+                        {
+                          "type": "icon",
+                          "level": 6,
+                          "content": "/default-home/home_responsive_1.png",
+                          "bold": true
+                        },
+                        {
+                          "type": "text",
+                          "content": "RESPONSIVO",
+                          "level": 4,
+                          "bold": true
+                        },
+                        {
+                          "type": "text",
+                          "content": "Seu site disponivel em qualquer dispositivo.",
+                          "bold": false,
+                          "level": 4
+                        }
+                      ],
+                      "backgroundColor": "#ffffff",
+                      "borderColor": "rgba(0,0,0,.125)",
+                      "shadowColor": "rgba(0,0,0,0.1)"
+                    }
+                  },
+                  "rows": [],
+                  "inline": null
+                }
+              ]
+            }
+          ],
+          "inline": null
+        }
+      ]
+    },
+    {
+      "id": "v7lw4l",
+      "cells": [
+        {
+          "id": "vqrwtk",
+          "size": 12,
+          "dataI18n": {},
+          "rows": [
+            {
+              "id": "pwz5xd",
+              "cells": [
+                {
+                  "id": "snaj23",
+                  "size": 12,
+                  "plugin": {
+                    "id": "ory/editor/core/content/divider",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "default": null
+                  },
+                  "rows": [],
+                  "inline": null
+                }
+              ]
+            },
+            {
+              "id": "xxe8g7",
+              "cells": [
+                {
+                  "id": "x2enht",
+                  "size": 12,
+                  "plugin": {
+                    "id": "ory/editor/core/content/slate",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "default": {
+                      "slate": [
+                        {
+                          "children": [
+                            {
+                              "text": "QUEM PODE SE BENEFICIAR?"
+                            }
+                          ],
+                          "type": "HEADINGS/HEADING-TWO",
+                          "data": {
+                            "align": "center"
+                          }
+                        }
+                      ]
+                    },
+                    "en": {
+                      "slate": [
+                        {
+                          "children": [
+                            {
+                              "text": "Next Level Content Editing"
+                            }
+                          ],
+                          "type": "HEADINGS/HEADING-TWO",
+                          "data": {
+                            "align": "center"
+                          }
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "ReactPage"
+                            }
+                          ],
+                          "type": "HEADINGS/HEADING-ONE",
+                          "data": {
+                            "align": "center"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "rows": [],
+                  "inline": null
+                }
+              ]
+            },
+            {
+              "id": "tp32dp",
+              "cells": [
+                {
+                  "id": "n638im",
+                  "size": 4,
+                  "plugin": {
+                    "id": "card",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "default": {
+                      "blocks": [
+                        {
+                          "type": "icon",
+                          "content": "/default-home/home_company_1.png",
+                          "level": 1
+                        },
+                        {
+                          "type": "text",
+                          "content": "Empresas",
+                          "level": 3,
+                          "bold": true
+                        }
+                      ],
+                      "backgroundColor": "transparent",
+                      "borderColor": "transparent",
+                      "shadowColor": "transparent"
+                    }
+                  },
+                  "rows": [],
+                  "inline": null
+                },
+                {
+                  "id": "vcfjqr",
+                  "size": 4,
+                  "plugin": {
+                    "id": "card",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "default": {
+                      "blocks": [
+                        {
+                          "type": "icon",
+                          "content": "/default-home/home_freelance_1.png",
+                          "level": 1
+                        },
+                        {
+                          "type": "text",
+                          "content": "Freelancers",
+                          "level": 3,
+                          "bold": true
+                        }
+                      ],
+                      "backgroundColor": "transparent",
+                      "borderColor": "transparent",
+                      "shadowColor": "transparent"
+                    }
+                  },
+                  "rows": [],
+                  "inline": null
+                },
+                {
+                  "id": "nv6jbx",
+                  "size": 4,
+                  "plugin": {
+                    "id": "card",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "default": {
+                      "blocks": [
+                        {
+                          "type": "icon",
+                          "content": "/default-home/home_comerciante_1.png",
+                          "level": 1
+                        },
+                        {
+                          "type": "text",
+                          "content": "Comerciantes",
+                          "level": 3,
+                          "bold": true
+                        }
+                      ],
+                      "backgroundColor": "transparent",
+                      "borderColor": "transparent",
+                      "shadowColor": "transparent"
+                    }
+                  },
+                  "rows": [],
+                  "inline": null
+                }
+              ]
+            },
+            {
+              "id": "2kjfhe",
+              "cells": [
+                {
+                  "id": "219ydo",
+                  "size": 12,
+                  "plugin": {
+                    "id": "ory/editor/core/content/slate",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "default": {
+                      "slate": [
+                        {
+                          "type": "HEADINGS/HEADING-FIVE",
+                          "children": [
+                            {
+                              "text": "Empreendedores, freelancers e comerciais locais que querem aumentar sua visibilidade e conquistar mais clientes podem aproveitar ao máximo essa oportunidade."
+                            }
+                          ],
+                          "data": {
+                            "align": "center"
+                          }
+                        },
+                        {
+                          "type": "HEADINGS/HEADING-FIVE",
+                          "children": [
+                            {
+                              "text": "Ideal para quem deseja divulgar serviços de forma prática, atraente e eficiente."
+                            }
+                          ],
+                          "data": {
+                            "align": "center"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "rows": [],
+                  "inline": null
+                }
+              ]
+            }
+          ],
+          "inline": null
+        }
+      ]
+    },
+    {
+      "id": "yefm31",
+      "cells": [
+        {
+          "id": "c6ofpo",
+          "size": 12,
+          "plugin": {
+            "id": "ory/editor/core/layout/background",
+            "version": 1
+          },
+          "dataI18n": {
+            "default": {
+              "modeFlag": 5,
+              "gradients": [],
+              "background": "/default-home/home_footer_1.jpg",
+              "isParallax": false
+            }
+          },
+          "rows": [
+            {
+              "id": "823dl2",
+              "cells": [
+                {
+                  "id": "1jd9jo",
+                  "size": 12,
+                  "plugin": {
+                    "id": "ory/editor/core/content/slate",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "default": {
+                      "slate": [
+                        {
+                          "type": "HEADINGS/HEADING-TWO",
+                          "children": [
+                            {
+                              "text": "PRONTO PARA CRIAR SEU FUTURO DIGITAL?"
+                            }
+                          ],
+                          "data": {
+                            "align": "center"
+                          }
+                        },
+                        {
+                          "type": "HEADINGS/HEADING-FOUR",
+                          "children": [
+                            {
+                              "text": "Milhares de negócios ja estão online, o seu é o proximo!"
+                            }
+                          ],
+                          "data": {
+                            "align": "center"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "rows": [],
+                  "inline": null
+                }
+              ]
+            },
+            {
+              "id": "489x5j",
+              "cells": [
+                {
+                  "id": "3vyu7n",
+                  "size": 12,
+                  "plugin": {
+                    "id": "button",
+                    "version": 1
+                  },
+                  "dataI18n": {
+                    "default": {
+                      "title": "CRIE SUA CONTA",
+                      "href": "/authentication/sign-up",
+                      "backgroundColor": "#f39708",
+                      "alignment": "center",
+                      "openInNewWindow": false
+                    }
+                  },
+                  "rows": [],
+                  "inline": null
+                }
+              ]
+            }
+          ],
+          "inline": null
+        }
+      ]
+    }
+  ]
+}

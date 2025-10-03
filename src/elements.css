@@ -1,0 +1,46 @@
+.react-page-plugins-content-divider {
+  background-color: #aaa !important;
+  width: 100% !important;
+  height: 2px !important;
+  border: none !important;
+}
+
+.editable-area code,
+.editable-area pre {
+  font-family: monospace !important;
+  border-radius: 0.3em !important;
+  padding: 0.4em !important;
+}
+
+.editable-area code {
+  display: inline !important;
+  margin: 0 0.5em !important;
+  white-space: pre !important;
+}
+
+.editable-area pre {
+  display: block !important;
+  margin: 1em !important;
+}
+
+.editable-area ul,
+.editable-area ol {
+  margin: 1em 0 !important;
+  list-style-type: inside !important;
+}
+
+.editable-area li {
+  margin: 0.2em 0 0.2em 1em !important;
+}
+
+.editable-area li p {
+  margin: 0 !important;
+}
+
+.editable-area ol {
+  list-style-type: decimal !important;
+}
+
+.editable-area ul {
+  list-style-type: disc !important;
+}
