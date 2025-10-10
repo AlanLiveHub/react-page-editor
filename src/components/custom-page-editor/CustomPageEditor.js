@@ -6,16 +6,16 @@ import CustomerNavBar from '../navbar/customer-navbar/CustomerNavbar.jsx'
 import Editor from "./editor/Editor.js";
 
 
-function CustomPageEditor({ edit }) {
+function CustomPageEditor({ edit, page_data, setDataPage, setSign }) {
 
 
   const [modeView, setModelView] = useState('desktop');
 
   return (
     <div className='main-app'>
-      <CustomerNavBar edit={ edit } onChangeView={setModelView}/>
+      {!edit ? <CustomerNavBar edit={ edit } onChangeView={setModelView} setSign={setSign}/> : null }
       <div className={`content view-${modeView}`}>
-        <Editor edit={ edit }/>
+        <Editor edit={ edit } page_data={page_data} setDataPage={setDataPage} />
       </div>
 
     </div>

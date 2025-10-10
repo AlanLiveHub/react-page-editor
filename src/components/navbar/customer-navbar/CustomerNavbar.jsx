@@ -5,7 +5,12 @@ import BarConfig from './bar-config/BarConfig.js'
 import React, { useEffect, useState } from 'react';
 import './style.css';
 
-const CustomerNavBar = ({ edit, onChangeView }) => {
+import Icon from "@mui/material/Icon";
+
+import LoginIcon from '@mui/icons-material/Login';
+import { Button } from '@mui/material';
+
+const CustomerNavBar = ({ edit, onChangeView, setSign }) => {
   const [isDark, setIsDark] = useState(false);
 
   useEffect(() => {
@@ -30,9 +35,19 @@ const CustomerNavBar = ({ edit, onChangeView }) => {
               </div>
               <ul className="nav-links">
                 <li><a href="/edition">Edit</a></li>
-              <li><a href="#sobre">Sobre</a></li>
-              <li><a href="#servicos">Serviços</a></li>
-              <li><a href="#contato">Contato</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li>
+              
+                  <Button
+  variant="text"
+  startIcon={<LoginIcon />}
+  onClick={()=> setSign('login')}
+>
+  Sign In
+</Button>
+                </li>
               </ul>
           </div>
       </nav>
