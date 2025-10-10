@@ -12,6 +12,9 @@ import { getHomePage } from "../../api/custom-pages";
 
 import { useHistory, useLocation } from 'react-router-dom';
 
+import PageStatus from './PageStatus';
+import toast from 'react-hot-toast';
+
 function Home() {
 
   const history = useHistory();
@@ -20,6 +23,20 @@ function Home() {
   const [modalSign, setModalSign] = useState(null);
 
   const [contentPage, setContentPage] = useState(); 
+
+  const [pageState, setPageState] = useState('loading');
+
+  function getDominioPrincipal(url) {
+  const parsedUrl = new URL(url);           // Cria o objeto URL
+  const hostname = parsedUrl.hostname;     // Obtém o nome do host (ex: test2.spd2.localhost)
+  
+  const domainParts = hostname.split('.'); // Divide o hostname em partes
+  
+  // Pega as duas últimas partes do domínio (ex: spd2.localhost)
+  const dominioPrincipal = domainParts.slice(domainParts.length - 2).join('.');
+  
+  return dominioPrincipal;
+}
 
   useEffect(() => {
     handleGet(); 
@@ -50,15 +67,19 @@ function Home() {
             // }
 
           } else {
-            alert(response.message ? response.message : "ERRO AO caregar");
+            toast.error(response.message ? response.message : "Não foi possivel caregar a página");
+            setPageState('not-found');
           }
         } else {
-          alert("ERRO AO caregar");
+          toast.error("Erro ao caregar");
+          setPageState('not-found');
+
         }
   
       } catch (err) {
         console.log(err);
         // setError("Erro ao atualizar o status da página.");
+        toast.error(err.message || 'Ocorreu um erro.');
       }
     };
 
@@ -66,9 +87,11 @@ function Home() {
     <>
       {contentPage ? 
         <CustomerPage page_data={contentPage} setSign={setModalSign} />
-    :
-    <div>VAZIO</div>
-}
+      :
+        <PageStatus status={pageState} enableReturn={false}/>
+      }
+
+
       {modalSign ? (
         <div
           style={{
