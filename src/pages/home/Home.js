@@ -14,6 +14,7 @@ import { useHistory, useLocation } from 'react-router-dom';
 
 import PageStatus from './PageStatus';
 import toast from 'react-hot-toast';
+import HomePageNavbar from "../../components/navbar/customer-navbar/HomePageNavbar.js";
 
 function Home() {
 
@@ -27,16 +28,28 @@ function Home() {
   const [pageState, setPageState] = useState('loading');
 
   function getDominioPrincipal(url) {
-  const parsedUrl = new URL(url);           // Cria o objeto URL
-  const hostname = parsedUrl.hostname;     // Obtém o nome do host (ex: test2.spd2.localhost)
+    const parsedUrl = new URL(url);           // Cria o objeto URL
+    const hostname = parsedUrl.hostname;     // Obtém o nome do host (ex: test2.spd2.localhost)
+    
+    const domainParts = hostname.split('.'); // Divide o hostname em partes
+    
+    // Pega as duas últimas partes do domínio (ex: spd2.localhost)
+    const dominioPrincipal = domainParts.slice(domainParts.length - 2).join('.');
+    
+    return dominioPrincipal;
+  }
+
+    const [isDark, setIsDark] = useState(false);
+
+    useEffect(() => {
+      const handleScroll = () => {
+        const offset = window.scrollY;
+        setIsDark(offset > 30); // muda para tema escuro após 200px
+      };
   
-  const domainParts = hostname.split('.'); // Divide o hostname em partes
-  
-  // Pega as duas últimas partes do domínio (ex: spd2.localhost)
-  const dominioPrincipal = domainParts.slice(domainParts.length - 2).join('.');
-  
-  return dominioPrincipal;
-}
+      window.addEventListener('scroll', handleScroll);
+      return () => window.removeEventListener('scroll', handleScroll);
+    }, []);
 
   useEffect(() => {
     handleGet(); 
@@ -85,6 +98,7 @@ function Home() {
 
   return (
     <>
+    <HomePageNavbar  pos={isDark ? 'fixed' : 'static'} setSign={setModalSign}/>
       {contentPage ? 
         <CustomerPage page_data={contentPage} setSign={setModalSign} />
       :

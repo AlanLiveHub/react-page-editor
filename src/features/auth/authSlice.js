@@ -44,6 +44,15 @@ export const authSlice = createSlice({
       }
     },
 
+    setCustomerSuccess: (state, action) => {
+        state.customer = action.payload.customer;
+        state.token = action.payload.token; // O token pode ser atualizado
+
+        // Salva o novo token e o cliente selecionado
+        localStorage.setItem('token', action.payload.token);
+        localStorage.setItem('customer', JSON.stringify(action.payload.customer));
+    },
+
     // Esta action será chamada para fazer logout
     logout: (state) => {
       state.user = null;
@@ -60,7 +69,7 @@ export const authSlice = createSlice({
 
 // O `createSlice` gera automaticamente os "action creators" para nós.
 // Estamos exportando-os aqui para que possamos usá-los em nossos componentes.
-export const { loginSuccess, logout } = authSlice.actions;
+export const { loginSuccess, setCustomerSuccess, logout } = authSlice.actions;
 
 // Também precisamos exportar o reducer principal gerado pelo slice.
 export default authSlice.reducer;

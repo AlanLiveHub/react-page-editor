@@ -5,10 +5,11 @@ import BarConfig from './bar-config/BarConfig.js'
 import React, { useEffect, useState } from 'react';
 import './style.css';
 
-import Icon from "@mui/material/Icon";
+import HomePageNavbar from './HomePageNavbar';
 
-import LoginIcon from '@mui/icons-material/Login';
-import { Button } from '@mui/material';
+import { Button, IconButton, Tooltip } from '@mui/material';
+
+import { Add as AddIcon, Edit as EditIcon, Delete as DeleteIcon, Login as LoginIcon  } from '@mui/icons-material';
 
 const CustomerNavBar = ({ edit, onChangeView, setSign }) => {
   const [isDark, setIsDark] = useState(false);
@@ -23,35 +24,38 @@ const CustomerNavBar = ({ edit, onChangeView, setSign }) => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  return (      
-    <div className={`customer-nav-bar ${isDark ? 'is_fixed' : ''}`} >
+  return (   
+    
+    <></>
+    // <div className={`customer-nav-bar ${isDark ? 'is_fixed' : ''}`} >
                  
-      {edit ? <BarConfig onChangeView={onChangeView}/> : null }
-      <nav className={`navbar ${isDark ? 'dark' : 'light'}`} >
-          <div className="navbar-container">
-              <div className="logo">
-                  <img src="logo512.png" alt=""/>
-                  SPD Services
-              </div>
-              <ul className="nav-links">
-                <li><a href="/edition">Edit</a></li>
-                <li><a href="#sobre">Sobre</a></li>
-                <li><a href="#servicos">Serviços</a></li>
-                <li><a href="#contato">Contato</a></li>
-                <li>
+    //   {edit ? <BarConfig onChangeView={onChangeView}/> : null }
+    //   <nav className={`navbar ${isDark ? 'dark' : 'light'}`} >
+    //       <div className="navbar-container">
+    //           <div className="logo">
+    //               <img src="logo512.png" alt=""/>
+    //               SPD Services
+    //           </div>
+    //           <ul className="nav-links">
+    //             <li><a href="/edition">Edit</a></li>
+    //             <li><a href="#sobre">Sobre</a></li>
+    //             <li><a href="#servicos">Serviços</a></li>
+    //             <li><a href="#contato">Contato</a></li>
+    //             <li>
+     
+    //                 <IconButton color='primary' size="small" onClick={()=> setSign('login')}>
+    //                   <LoginIcon />
+    //                 </IconButton>
               
-                  <Button
-  variant="text"
-  startIcon={<LoginIcon />}
-  onClick={()=> setSign('login')}
->
-  Sign In
-</Button>
-                </li>
-              </ul>
-          </div>
-      </nav>
-    </div>
+
+    //             </li>
+    //           </ul>
+
+                  
+                 
+    //       </div>
+    //   </nav>
+    // </div>
   );
 };
 

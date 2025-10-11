@@ -20,7 +20,7 @@ const getRoutes = (allRoutes) =>
 
     if (route.route) {
       // Lógica de decisão: é privada ou pública?
-      if (route.isPrivate) {
+      if (route.isPrivate && !['select-customer'].includes(route.key)) {
         // Se a rota for privada, use o componente PrivateRoute
         return <PrivateRoute 
           exact

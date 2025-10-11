@@ -12,6 +12,8 @@ import CustomerFormPage from "./pages/customers/customer-form/CustomerForm.js";
 
 import AgentsList from "./pages/agentes/list/list.js";
 
+import SelectCustomerPage from './pages/select-customer/SelectCustomerPage';
+
 const routes = [
 
   // Rotas públicas
@@ -101,6 +103,13 @@ const routes = [
     key: "agents-edit",
     route: "/agents/edit/:id",
     // component: AgentFormPage,
+    isPrivate: true,
+  },
+
+  {
+    key: 'select-customer',
+    route: '/select-customer',
+    component: SelectCustomerPage,
     isPrivate: true,
   },
 

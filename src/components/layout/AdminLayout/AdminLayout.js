@@ -70,14 +70,14 @@ const AdminLayout = ({ children }) => {
                     </ListItemButton>
                 </ListItem>
 
-                <ListItem disablePadding>
+                {/* <ListItem disablePadding>
                     <ListItemButton component={Link} to="/customers">
                         <ListItemIcon>
                             <EditIcon />
                         </ListItemIcon>
                         <ListItemText primary="Customers" />
                     </ListItemButton>
-                </ListItem>
+                </ListItem> */}
 
                 <ListItem disablePadding>
                     <ListItemButton component={Link} to="/pages">
@@ -96,6 +96,17 @@ const AdminLayout = ({ children }) => {
                         <ListItemText primary="Agentes" />
                     </ListItemButton>
                 </ListItem>
+
+                <ListItem disablePadding>
+                    <ListItemButton component={Link} to="/select-customer">
+                        <ListItemIcon>
+                            <EditIcon />
+                        </ListItemIcon>
+                        <ListItemText primary="select-customer" />
+                    </ListItemButton>
+                </ListItem>
+
+ 
 
                 <ListItem disablePadding>
                     <ListItemButton onClick={handleLogout}>

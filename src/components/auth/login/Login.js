@@ -77,7 +77,13 @@ const Login = ({setSign}) => {
               dispatch(loginSuccess({ user: data.user, token: data.access_token, customer: data.customer, expires_at: data.expires_at }));
               setSubmitting(false);
               setTimeout(() => {
-                history.push("/dashboard");
+
+                if ( data.redirect ) {
+                  history.push("/select-customer");
+                } else {
+                  history.push("/dashboard");
+                }
+                
               }, 0);
             } catch (err) {
               setError(err.message || "Erro ao fazer login");
